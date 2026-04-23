@@ -1,0 +1,205 @@
+.analytics-page {
+  padding-bottom: 5rem;
+}
+
+.analytics-header {
+  margin-bottom: 3rem;
+}
+
+.analytics-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.analytics-header p {
+  color: var(--text-secondary);
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 2rem;
+}
+
+.chart-card {
+  padding: 2rem;
+  border-radius: 24px;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.chart-legend {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.dot.primary {
+  width: 8px;
+  height: 8px;
+  background: var(--primary);
+  border-radius: 50%;
+}
+
+.chart-wrapper {
+  width: 100%;
+}
+
+/* Insight Cards */
+.insight-cards {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.insight-card {
+  padding: 1.5rem;
+  border-radius: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.insight-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.insight-info h4 {
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.insight-info p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.main-chart {
+  grid-column: 1;
+}
+
+.radar-chart {
+  grid-column: 1;
+}
+
+@media (max-width: 1100px) {
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .insight-cards {
+    grid-column: 1;
+    grid-row: auto;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  
+  .insight-card {
+    flex: 1;
+    min-width: 250px;
+  }
+}
+
+/* Diagnosis Report */
+.diagnosis-report {
+  margin-top: 3rem;
+  padding: 3rem;
+  border-radius: 32px;
+}
+
+.report-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.report-header h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.report-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.diagnosis-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.diag-head {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.diag-tag {
+  font-size: 0.7rem;
+  font-weight: 900;
+  padding: 0.3rem 0.8rem;
+  border-radius: 4px;
+  letter-spacing: 1px;
+}
+
+.diag-tag.strength { background: rgba(0, 255, 136, 0.1); color: #00ff88; }
+.diag-tag.weakness { background: rgba(255, 77, 77, 0.1); color: #ff4d4d; }
+.diag-tag.roadmap { background: rgba(58, 134, 255, 0.1); color: #3a86ff; }
+
+.diagnosis-item h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+  color: #fff;
+}
+
+.diagnosis-item p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  max-width: 800px;
+}
+
+.action-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.action-list li {
+  position: relative;
+  padding-left: 1.5rem;
+  font-size: 0.95rem;
+  color: #e0e0e0;
+}
+
+.action-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: #facd13;
+  font-weight: 800;
+}
